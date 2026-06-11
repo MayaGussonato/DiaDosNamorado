@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monalysa </title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Música de fundo -->
+  <audio id="bgMusic" loop>
+    <source src="assets/frank_ocean_ivy.mp3" type="audio/mpeg">
+  </audio>
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <img src="assets/quadra.jpeg" alt="Nós duas" class="main-photo">
+
+      <h1>Feliz Dia Dos Namorados </h1>
+
+      <h2>Monalysa</h2>
+
+      <p>
+        Este site foi criado para guardar pequenos momentos que,
+        juntos, viram grandes histórias.
+        Aqui cada imagem, cada detalhe e cada lembrança tem um
+        significado especial.
+        Porque algumas conexões não são comuns...
+        são destino em forma de pessoa.
+      </p>
+
+      <button id="loveButton">
+        Clique aqui 💌
+      </button>
+
+    </div>
+
+  </section>
+
+  <section class="love-message hidden" id="messageSection">
+
+    <div class="glass-card">
+
+      <h2>Nossa História ✨</h2>
+
+      <p>
+        Em um mundo gigante, cheio de pessoas e caminhos diferentes,
+        eu tive a sorte absurda de encontrar você.
+      </p>
+
+      <p>
+        Seu sorriso virou paz.
+        Sua voz virou lar.
+        Seus abraços viraram meu lugar seguro.
+      </p>
+
+      <p>
+        Obrigado por existir, Monalysa ❤️
+        Você virou detalhe em tudo que é bonito.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="gallery-grid">
+
+    <div class="card">
+      <img src="assets/azul.jpeg" alt="">
+    </div>
+
+    <div class="card">
+      <video controls muted>
+        <source src="assets/video.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <img src="assets/mac.jpeg" alt="">
+    </div>
+
+    <div class="card">
+      <img src="assets/espelho.jpeg" alt="">
+    </div>
+
+    <div class="card">
+      <video controls muted>
+        <source src="assets/praca.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <img src="assets/grude.jpeg" alt="">
+    </div>
+
+    <div class="card">
+      <img src="assets/preto e branco.jpeg" alt="">
+    </div>
+
+    <div class="card">
+      <video controls muted>
+        <source src="assets/escola.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="card">
+      <img src="assets/rosa.jpeg" alt="">
+    </div>
+
+  </section>
+
+  <section class="counter-section">
+
+    <div class="counter-card">
+
+      <h2>Um momento muito especial ❤️</h2>
+
+      <div id="counter"></div>
+
+    </div>
+
+  </section>
+
+  <section class="final-section">
+
+    <div class="final-card">
+
+      <h2>Eu te amo ❤️</h2>
+
+      <p>
+        Que nossa história continue crescendo
+        igual um céu cheio de estrelas rosas brilhando.
+      </p>
+
+      <button onclick="createHearts()">
+        Mais amor 💖
+      </button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
